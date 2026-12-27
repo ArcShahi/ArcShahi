@@ -1,14 +1,26 @@
-I'm currently exploring things and niches. Learning what fascinates me...
+An adventurer on different quests, learning whatever fascinates me. 
 
-Interested in Game Engines , Graphics Programming , System programming  ,Low-level performance engineering and implementing research papers from these areas in code.
+Interested in Game Engines , Graphics Programming, System programming,  Low-level performance engineering and implementing research papers from these areas in code.
 
-I'm intrigued by how things work after stripping down the layers of abstractions. I learn and apply anything that pushes my curiosity to a certain threshold.
+I like stripping away abstractions of interesting things to know more about them. 
 
-My priority is **mathematics**  right now. It allows us to do many things quite elegantly in programming , from Shader art to performance optimization, simulations and so on.
+Current Quest : Mathematics
+
+```mermaid
+radar-beta
+  title Skill Map
+  axis cpp["C++"], asm["x86-64"], simd["AVX2"], glsl["GLSL"], py["Python"], math["Math"]
+  curve me["Me"]{4, 3, 3, 3, 3, 2}
+  min 0
+  max 5
+  ticks 5
+  graticule polygon
+  showLegend false
+```
 
 
 ----
-I know :
+Inventory :
 - C++
 - x86-64 Assembly
 - AVX2 SIMD
@@ -17,16 +29,13 @@ I know :
 - Lua
 - GLSL 
 
-I try to create anything that pushes my interest to a certain level.
-
 
 Future :
-
-- LLVM
-- Vulkan / DirectX
+- LLVM 
+- Vulkan or DirectX 
 - Haskell
-
 
 ----
 
+*Mathematics is art...programming is art"*
 > Shahi ( *prefers natural stupidity over artificial intelligence* )
