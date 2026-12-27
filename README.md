@@ -26,7 +26,7 @@ Future quests :
 ----
 
 ```nasm
-mov rbx, [rel 💖]
+mov rax, [rel 💖]
 ```
 
 
