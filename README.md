@@ -26,8 +26,9 @@ Future quests :
 ----
 
 ```nasm
-LOCK 💖
+mov rbx, [rel 💖]
 ```
+
 
 *"Mathematics is art...programming is art."*
 > Shahi ( *prefers natural stupidity over artificial intelligence* )
