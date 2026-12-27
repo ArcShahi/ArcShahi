@@ -1,23 +1,11 @@
-An adventurer on different quests, learning whatever fascinates me. 
 
-Interested in Game Engines , Graphics Programming, System programming,  Low-level performance engineering and implementing research papers from these areas in code.
+An adventurer on side quests, mostly, learning whatever fascinates me. 
+
+Interested in Game Engines , Graphics Programming, System Programming,  Low-Level performance engineering and implementing research papers from these areas in code.
 
 I like stripping away abstractions of interesting things to know more about them. 
 
-Current Quest : Mathematics
-
-```mermaid
-radar-beta
-  title Skill Map
-  axis cpp["C++"], asm["x86-64"], simd["AVX2"], glsl["GLSL"], py["Python"], math["Math"]
-  curve me["Me"]{4, 3, 3, 3, 3, 2}
-  min 0
-  max 3
-  ticks 6
-  graticule polygon
-  showLegend false
-```
-
+**Current Quest: Mathematics** <!-- Main quest: not found (yet) -->
 
 ----
 Inventory :
@@ -30,12 +18,16 @@ Inventory :
 - GLSL 
 
 
-Future :
+Future quests :
 - LLVM 
 - Vulkan or DirectX 
 - Haskell
 
 ----
 
-*Mathematics is art...programming is art"*
+```nasm
+LOCK 💖
+```
+
+*"Mathematics is art...programming is art."*
 > Shahi ( *prefers natural stupidity over artificial intelligence* )
