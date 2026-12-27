@@ -12,8 +12,8 @@ radar-beta
   axis cpp["C++"], asm["x86-64"], simd["AVX2"], glsl["GLSL"], py["Python"], math["Math"]
   curve me["Me"]{4, 3, 3, 3, 3, 2}
   min 0
-  max 5
-  ticks 5
+  max 3
+  ticks 6
   graticule polygon
   showLegend false
 ```
